@@ -1,0 +1,56 @@
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+button {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: gray;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 15px;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+}
+
+.card h3 {
+  color: black;
+}
+
+.card p {
+  color: #555;
+}
